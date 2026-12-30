@@ -1,0 +1,9 @@
+{
+  count: 2880,
+  total: 3638,
+  rows: 343,
+  weekdays: 210,
+  stops: 42,
+  segments: 89,
+  partial: 68
+}

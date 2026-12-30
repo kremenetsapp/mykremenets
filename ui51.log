@@ -1,0 +1,18 @@
+main, branding
+sw [ 'km-public-a7ceabe16e73c3' ]
+sat
+Live settings via curl, email: true
+registration UI
+share
+offline schedule
+layout 320 [ 320, 320, 222, 320 ]
+layout 375 [ 375, 375, 310, 375 ]
+layout 390 [ 390, 390, 326, 390 ]
+layout 414 [ 414, 414, 377, 414 ]
+layout 430 [ 430, 430, 413, 430 ]
+layout 768 [ 768, 768, 952, 354 ]
+layout 844 [ 844, 844, 294, 388 ]
+layout 1024 [ 1024, 1024, 704, 354 ]
+layout 1280 [ 1280, 1280, 736, 394 ]
+layout 1440 [ 1440, 1440, 828, 444 ]
+layout 1920 [ 1920, 1920, 1008, 460 ]

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://avtobus.kremenetsapp.workers.dev/sitemap.xml

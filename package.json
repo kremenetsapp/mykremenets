@@ -1,0 +1,1 @@
+{"name":"kremenets-static","private":true,"scripts":{"build":"esbuild account.jsx --jsx-factory=tn.createElement --outfile=account.js && python build5.py","test":"node test5.cjs && node mocktest.cjs && node verify5.cjs"},"devDependencies":{"esbuild":"0.28.2","playwright":"1.62.1","@sparticuz/chromium":"138.0.2"}}
